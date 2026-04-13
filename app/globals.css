@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+/* --- 1. KONFIGURASI TEMA TAILWIND V4 --- */
+@theme {
+  /* Warna Custom */
+  --color-lightGray: #F5F5F5;
+  --color-orange: #E62E00;
+  --color-darkGray: #1A1A1A;
+  --color-blackPure: #000000;
+  --color-gray55: #555555;
+  --color-dark12: #121212;
+  --color-grayD9: #D9D9D9;
+  --color-gray2f: #2f2f2f;
+
+  /* Font Variables (Mapping variabel CSS dari layout.js ke Tailwind) */
+  --font-oswald: var(--font-oswald);
+  --font-anton: var(--font-anton);
+  
+  /* Default Sans/Mono (Opsional) */
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+/* --- 2. PENGATURAN DASAR (RESET) --- */
+:root {
+  --background: #1a1a1a;
+  --foreground: #f5f5f5;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #1a1a1a;
+    --foreground: #f5f5f5;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans); /* Default font aplikasi */
+}
+
+/* --- 3. CUSTOM FONT CLASSES (SESUAI REQUEST) --- */
+
+/* Class untuk Oswald Regular (400) */
+/* Cara pakai: className="font-oswald" */
+.font-oswald {
+  font-family: var(--font-oswald);
+  font-weight: 400;
+}
+
+/* Class untuk Oswald Bold (700) */
+/* Cara pakai: className="font-oswald-bold" */
+.font-oswald-bold {
+  font-family: var(--font-oswald);
+  font-weight: 700;
+}
+
+.font-oswald-medium {
+  font-family: var(--font-oswald);
+  font-weight: 500;
+}
+/* Class untuk Anton */
+/* Cara pakai: className="font-anton" */
+.font-anton {
+  font-family: var(--font-anton);
+  font-weight: 400;
+}
